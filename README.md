@@ -1,57 +1,33 @@
 # Hi, I'm Prashant Hukare 👋
 
-### Aspiring Cloud & DevOps Engineer
+### Aspiring Cloud & DevOps Engineer | BCA 2026 | Nagpur, India
 
-BCA Graduate | Passionate about Cloud Computing, Linux, Containerization and Automation.
+I learn by building: real deployments on AWS, containers with Docker,
+and orchestration with Kubernetes.
 
-I am building my skills in Cloud and DevOps through hands-on labs, practical exercises and real-world deployment projects.
+## 🚀 Featured projects
 
----
+- **[Docker Personal Website on EC2](https://github.com/prashanthukare/docker-practicals)** -
+  Custom Nginx image built, deployed on AWS EC2, published to
+  [Docker Hub](https://hub.docker.com/r/prashanthukare/my-personal-website).
+- **[Kubernetes Practicals on EKS](https://github.com/prashanthukare/kubernetes-practicals)** -
+  Pods, Deployments and Services with YAML manifests and kubectl on Amazon EKS.
+- **[3-Tier App on Kubernetes](https://github.com/prashanthukare/k8s-3tier-app)** -
+  Frontend, backend and MySQL on Kubernetes with HPA autoscaling (2-6 pods),
+  NGINX Ingress and GitHub Actions CI/CD.
 
-## 🚀 Technical Skills
+## 🛠️ Skills
+- **Cloud:** AWS (EC2, S3, IAM, VPC, EKS)
+- **Containers:** Docker, Kubernetes
+- **OS:** Linux
+- **CI/CD:** GitHub Actions (learning)
+- **IaC:** Terraform (learning)
+- **Scripting:** Bash (learning), Python basics
+- **Tools:** Git, GitHub, GitLab, VS Code
 
-- **Cloud:** AWS (EC2, S3, IAM, VPC)
-- **Operating System:** Linux
-- **Containerization:** Docker
-- **Container Orchestration:** Kubernetes
-- **Version Control:** Git, GitHub, GitLab
-- **Programming:** Python, HTML, CSS
-- **CI/CD:** Currently Learning
+## 📫 Connect
+- Email: prashanthukare8@gmail.com
+- LinkedIn: [Prashant Hukare](https://www.linkedin.com/in/prashanthukare/)
+- GitLab: [prashant-hukare](https://gitlab.com/prashant-hukare)
 
----
-
-## 🛠️ Hands-on Practice
-
-- Linux Administration and Server Management
-- AWS EC2 Instance Setup and Deployment
-- Docker Images, Containers and Networking
-- Kubernetes Pods, Deployments and Services
-- Git Branching and GitLab Workflows
-
----
-
-## 📚 Currently Learning
-
-- Kubernetes and Container Orchestration
-- CI/CD with GitHub Actions
-- Cloud Deployment Automation
-- Infrastructure as Code
-
----
-
-## 🎯 Career Goal
-
-To grow as a Cloud & DevOps Engineer by building practical projects, improving automation skills and contributing to real-world infrastructure and deployment workflows.
-
----
-
-## 📫 Connect With Me
-
-- **Email:** prashanthukare8@gmail.com
-- **LinkedIn:** [Prashant Hukare](https://www.linkedin.com/in/prashanthukare/)
-- **GitHub:** [prashant-hukare](https://github.com/prashant-hukare)
-- **GitLab:** [prashant-hukare](https://gitlab.com/prashant-hukare)
-
----
-
-⭐ *Learning every day. Building one project at a time.*
+⭐ Learning every day. Building one project at a time.
